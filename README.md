@@ -102,7 +102,6 @@ taskflow-todo-app/
 │   ├── empty-state.png
 │   └── mobile-view.png
 ├── README.md           # Project documentation
-├── LICENSE             # MIT License
 └── .gitignore          # Git ignore rules
 ```
 
@@ -122,9 +121,3 @@ taskflow-todo-app/
 ## Author
 
 - **GitHub:** [@Chayan1906](https://github.com/Chayan1906)
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
