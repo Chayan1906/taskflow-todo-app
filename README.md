@@ -64,7 +64,7 @@ A clean, modern, responsive **To-Do List web application** built with pure **HTM
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/taskflow-todo-app.git
+   git clone https://github.com/Chayan1906/taskflow-todo-app.git
    ```
 2. **Navigate into the project folder:**
    ```bash
@@ -121,9 +121,7 @@ taskflow-todo-app/
 
 ## Author
 
-- **GitHub:** [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
-
-*(Replace `YOUR-USERNAME` with your actual GitHub username.)*
+- **GitHub:** [@Chayan1906](https://github.com/Chayan1906)
 
 ---
 
