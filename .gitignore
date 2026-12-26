@@ -1,0 +1,19 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary & log files
+*.log
+tmp/
+temp/
+
+# Node / package artifacts (not used in this project)
+node_modules/
+package-lock.json
